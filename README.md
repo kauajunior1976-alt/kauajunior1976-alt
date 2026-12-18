@@ -13,3 +13,11 @@ Ampliar meus conhecimentos, desenvolver projetos, compartilhar aprendizados e co
 
 * Técnico em Agronegócio – Instituto Federal de Sergipe (IFS).
 * Graduação em Zootecnia – Universidade Federal de Sergipe (UFS).
+ <p align="left">
+  <a href="https://www.instagram.com/Kauajunior__/">
+    <img src="https://img.shields.io/badge/Instagram-@Kauajunior__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <a href="https://github.com/SEU_USUARIO">
+    <img src="https://img.shields.io/badge/GitHub-My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
