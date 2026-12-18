@@ -1,16 +1,15 @@
-## Hi there 👋
+## Olá! Eu sou Kauã Júnior 👋.
+🎓 Estudante de Zootecnia na Universidade Federal de Sergipe (UFS) – Campus do Sertão.
 
-<!--
-**kauajunior1976-alt/kauajunior1976-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou Técnico em Agronegócio pelo Instituto Federal de Sergipe (IFS) e tenho interesse em pesquisa científica, inovação, sustentabilidade e desenvolvimento de tecnologias aplicadas ao setor agropecuário.
 
-Here are some ideas to get you started:
+Já tive experiência como bolsista de iniciação científica pelo CNPq/PIBIC, participando de atividades voltadas à pesquisa e ao desenvolvimento científico.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 Objetivos
+
+Ampliar meus conhecimentos, desenvolver projetos, compartilhar aprendizados e contribuir para o avanço da ciência e da tecnologia no agronegócio.
+
+📚 Formação
+
+* Técnico em Agronegócio – Instituto Federal de Sergipe (IFS).
+* Graduação em Zootecnia – Universidade Federal de Sergipe (UFS).
